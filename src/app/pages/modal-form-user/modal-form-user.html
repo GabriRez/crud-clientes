@@ -1,0 +1,89 @@
+<div class="container">
+    <h1 class="titulo">Cadastro de Clientes</h1>
+    <h2 class="subtitulo">Preencha o formulário com os dados do cliente</h2>
+
+    <!-- área de formulários com inputs -->
+    <form class="row" [formGroup]="formUser">
+        <div class="col-12">
+            <mat-form-field class="example-full-width">
+                <mat-label>Cpf</mat-label>
+                <input type="text" matInput formUser="cpf" placeholder="000.000.000-00">
+                @if (formUser.controls['cpf'].valid) {
+                <mat-error>Cpf inválido</mat-error>
+                }
+            </mat-form-field>
+            <!--  -->
+            <mat-form-field class="example-full-width">
+                <mat-label>Nome</mat-label>
+                <input type="text" matInput formUser="name" placeholder="Nome do cliente">
+                @if (formUser.controls['name'].valid) {
+                <mat-error>Digite um nome válido</mat-error>
+                }
+            </mat-form-field>
+            <!--  -->
+            <mat-form-field class="example-full-width">
+                <mat-label>E-mail</mat-label>
+                <input type="email" matInput formUser="email" placeholder="Email@">
+                @if (formUser.controls['email'].valid) {
+                <mat-error>Digite um email válido</mat-error>
+                }
+            </mat-form-field>
+            <!--  -->
+            <mat-form-field class="example-full-width">
+                <mat-label>Telefone</mat-label>
+                <input type="text" matInput formUser="fone" placeholder="Número de telefone">
+                @if (formUser.controls['fone'].valid) {
+                <mat-error>Digite um número válido</mat-error>
+                }
+            </mat-form-field>
+            <!--  -->
+            <mat-form-field class="example-full-width">
+                <mat-label>CEP</mat-label>
+                <input type="text" matInput formUser="cep" placeholder="00000-000">
+                @if (formUser.controls['cep'].valid) {
+                <mat-error>Digite um cep válido</mat-error>
+                }
+            </mat-form-field>
+            <!--  -->
+            <mat-form-field class="example-full-width">
+                <mat-label>Rua</mat-label>
+                <input type="text" matInput formUser="rua" placeholder="Rua">
+                @if (formUser.controls['rua'].valid) {
+                <mat-error>Rua inválida</mat-error>
+                }
+            </mat-form-field>
+            <!--  -->
+            <mat-form-field class="example-full-width">
+                <mat-label>Número</mat-label>
+                <input type="text" matInput formUser="num" placeholder="Número da casa">
+                @if (formUser.controls['num'].valid) {
+                <mat-error>Digite um número válido</mat-error>
+                }
+            </mat-form-field>
+            <!--  -->
+            <mat-form-field class="example-full-width">
+                <mat-label>Complemento</mat-label>
+                <input type="text" matInput formUser="compl" placeholder="Complemento">
+                @if (formUser.controls['compl'].valid) {
+                <mat-error>Digite um complemento válido</mat-error>
+                }
+            </mat-form-field>
+            <!--  -->
+            <mat-form-field class="example-full-width">
+                <mat-label>Bairro</mat-label>
+                <input type="text" matInput formUser="bairro" placeholder="Bairro">
+                @if (formUser.controls['bairro'].valid) {
+                <mat-error>Digite um bairro válido</mat-error>
+                }
+            </mat-form-field>
+            <!--  -->
+            <mat-form-field class="example-full-width">
+                <mat-label>Cidade</mat-label>
+                <input type="text" matInput formUser="cidade" placeholder="Cidade">
+                @if (formUser.controls['cidade'].valid) {
+                <mat-error>Digite uma cidade válida</mat-error>
+                }
+            </mat-form-field>
+        </div>
+    </form>
+</div>

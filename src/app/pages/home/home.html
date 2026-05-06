@@ -1,0 +1,80 @@
+<app-menu></app-menu>
+<!-- criar a linha principal para receber os elementos -->
+<div class="container-fluid">
+    <div class="row">
+        <!-- coluna/card esquerdo -->
+         <div class="col-8">
+            <!-- Card superior esquerdo/Marketing -->
+            <div class="cardSuperior">
+                <div class="row">
+                    <div class="col-8">
+                        <h1 class="titulo">CRUD CLIENTES</h1>
+                        <h3 class="subtitulo">Mais eficiência na <span>gestão dos clientes</span> e suas necessidades
+                            Com <span>CRUD Clientes</span> seu trabalho fica mais rápido e preciso.
+                            Simplifique a <span>gestão de clientes</span> de sua empresa!
+                            Dashboard com informações gerais do sistema
+                        </h3>
+                        </div>
+                        <div class="col-4">
+                            <img src="assets/dashboard.png" alt="" width="120%">
+                        </div> 
+                </div>
+            </div>
+            <!-- Card meio - Esquerda -->
+             <div class="row">
+                 <div class="col-6">
+                     <div class="card-info">
+                         <div class="row">
+                             <div class="col-8">
+                                 <p class="texto-card">Total de clientes cadastrados</p>
+                                 <p class="numero-card">80</p>
+                                 <p class="destaque-card">+5 clientes adicionados hoje</p>
+                                </div>
+                                <div class="col-4">
+                                    <!-- para o spinner funcionar deve-se fazer o import da biblioteca -> app-module.ts -->
+                                    <!-- biblioteca: import { MatProgressSpinnerModule } from '@angular/material/progress-spinner'; -->
+                                    <!-- caso seja necessário instale a biblioteca do angular no projeto novamente -> ng add @angular/material -->
+                                    <mat-progress-spinner class="example-margin mx-auto" mode="determinate" value="60"></mat-progress-spinner>
+                                    <p class="info-spinner">80/150</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>   
+                <!--  Card meio - Direita  -->
+                <div class="col-6">
+                    <div class="card-info">
+                        <div class="row">
+                            <div class="col-8">
+                                <p class="texto-card">Total de clientes ativos</p>
+                                <p class="numero-card">68</p>
+                                <p class="destaque-card">+2 clientes este mês</p>
+                            </div>
+                            <div class="col-4">
+                                <mat-progress-spinner class="example-margin mx-auto" mode="determinate" value="40"></mat-progress-spinner>
+                                <p class="info-spinner">68/150</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+         </div>
+
+         <!-- card info/user direito -->
+         <div class="col-4">
+            <div class="card-info">
+                <div class="container-perfil">
+                    <div class="foto"><mat-icon>account_circle</mat-icon> </div>
+                    <div class="nome"><p>Gabriel</p></div>
+                    <div class="re">09122008</div>
+                    <div class="cargo">Técnico em informática</div>    
+                </div>
+
+                <hr class="hr">
+                <p class="texto">8 gramas de proteína?</p>
+                <hr class="hr">
+
+                <li><mat-icon>person</mat-icon>Perfil do usuário</li>
+            </div>
+         </div>
+    </div>
+</div>

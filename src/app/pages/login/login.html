@@ -1,0 +1,23 @@
+<!-- 3 interface de login do sistema -->
+
+<!-- Criar uma div para desabilitar imagem em mobile -->
+    <!-- para interfaces menores display=none -->
+    <!-- para interfaces maiores, display exibe e bloqueia -->
+<div class="area-login-background d-none d-md-block"></div>
+
+<!-- div para a area de login -->
+<div class="area-form">
+    <form action="">
+        <!-- Título do form -->
+        <h1 class="titulo">CRUD de CLIENTES</h1>
+        <!-- Subtítulo do form -->
+        <H2 class="subtitulo">Gestão de clientes</H2>
+        <input [(ngModel)]="userName" [ngModelOptions]="{standalone: true}" type="text" class="input-form" 
+        placeholder="Digite seu nome">
+        <div class="area-btn">
+            <app-button txtButton="ACESSAR" (click)="login()"></app-button>
+        </div>
+    </form>
+
+    <p class="footer">© 2026 - Desenvolvido por Xulambs SA - Todos os direitos reservados</p>
+</div>

@@ -1,0 +1,138 @@
+Programação com bootstrap + Angular + NodeJS
+* Instalar NodeJS(web)
+
+* instalar angular no projeto (terminal)
+    npm install -g @angular/cli
+
+* instalar angular material no projeto (terminal)
+    ng  add @angular/material
+
+* criar um projeto/programa (terminal)
+    ng new "nomeProjeto" --no-standalone
+
+* executar o projeto/programa
+    ng serve -o
+
+** configurações iniciais no projeto
+
+-Excluir o conteudo de: /src/app/app.html
+    adicionar o comando: <router-outlet></router-outlet>
+
+- Instalar o bootstrap no projeto
+    npm install bootstrap
+- Adicionar biblioteca do bootstrap no projeto: /src/style.scss
+    @import '../node_modules/bootstrap/dist/css/bootstrap.min.css';
+
+** Criar componentes no projeto
+    ng generate component componentes/"nome do componetne"
+    ng generate component componentes/button
+
+** Adicionar o componente button no projeto: /button/button.html
+
+** Adicionar estilo ao componente button: /button/button.scss
+
+** chamar o componente button: /app/app.html 
+    <app-button></app-button>
+
+3- Configurar margem para o component button :app/app.html
+
+4- Configurar o button para ser dinâmico: /button/button.ts
+    -criar uma variavel tipo string -> label do button
+    -chamamos a variavel em button.html{{txtButton}}
+    -Adicionar propriedade input ao elemento button: button.ts
+    -Atribuir vários valores para o label do txtButton: app.html
+
+
+############################# ##################################
+################# COMECO Programação #######################
+1 - Criar componente pages para pagina de login
+    ng generate component pages
+2 - Criar ROTA para o arquivo inicial - login:
+    -> /app/app-routing-modules.ts
+    -> ...const routes: Rules = [];
+3 - Configurar a interface do login + css: login.html + login.scss
+
+4 - Criar a estrutura do componente home: ng g c pages/home
+    4.1 - Criar rota para home -> app-routing-modules.ts
+
+5 - Direcionar o login para home após autenticação
+    >> editar input e button >> login.html
+    <input [(ngModel)]="userName" [ngModelOptions]="{standalone: true}" type="text" class="input-form" 
+        placeholder="Digite seu nome">
+    <div class="area-btn">
+            <app-button txtButton="ACESSAR" (click)="login()"></app-button>
+        </div>
+
+    ** Adicionar módulo do angular no projeto -> app-module.ts
+    
+    5.1 - Criar a variavel 'userName' -> login.ts
+    export class Login{
+        userName: string;
+    }
+
+    ** habilitar a variável inicializar vazia -> tsconfig.json
+    add >>  "strictPropertyInitialization": false,
+
+6 -  Criar a função login() -> login.ts
+    export class Login {
+        userName: string;
+        login(){
+            sessionStorage.setItem('user', this.userName);
+        }
+    }
+
+7 - Criar a rota para a pagina home -> login.ts
+    export class login{
+        userName: string;
+        // construção de uma rota
+        constructor(private rota: Router) {}
+        login(){
+            sessionStorage.setItem('user', this.userName);
+            this.rota.navigate(['home']);
+        }
+    }
+
+8 - Criar o componente menu
+    ng g c componente/menu
+    apontar o path para o menu -> app-routing-module.ts
+
+    8.1 - add menu dentro de home -> home.html
+        <app-menu></app-menu>
+
+    8.2 - Programar e estilizar menu da página home -> menu.html e menu.scss
+        adicionar bibliotecas de icones ao projeto -> app.modules.ts
+
+9 - importar a biblioteca 'material' do @angular -> app-module.ts
+    import { MatIconModule } from '@angular/material/icon';
+    import { MatProgressSpinnerModule } from '@angular/material/progress-spinner';
+
+    imports: [
+    ...
+    MatIconModule,
+    MatProgressSpinnerModule,
+    ],
+
+10 - Programar menu.html e menu.scss
+
+11 - criar 'clientes' em pages
+    ng g c pages/clientes
+
+    11.1 - Chamar menu em clientes.html
+        <app-menu></app-menu>
+
+########################################################
+
+12 - Construção da interface home -> home.html
+
+#######################################################
+
+13 - Construção da interface clientes --> clientes.html / clientes.scss
+    13.1 - Adicionar campo de pesquisa
+    13.2 - Adicionar botão para cadastro de novos clientes  
+    13.3 - Adicionar estrutura da tabela para listar os clientes cadastrados
+    13.4 - Conectar tabela ao banco de dados
+    13.5 - Configurar estrutura da tabela
+
+##############################################################
+
+14 - 

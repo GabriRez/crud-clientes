@@ -1,0 +1,48 @@
+.menu{
+    width: 200px;
+    height: 100vh;
+    background-color: #ffdb8d;
+    display: block;
+    float: left;
+    padding: 10px;
+    box-shadow: 3px 0px 8px 5px #c5c5c5;
+    margin-right: 16px;
+
+    ul{padding: 0px;}
+}
+
+.txtLogo{
+    font-size: 20px;
+    font-weight: bolder;
+    margin-left: 0px;
+    margin-bottom: 30px;
+    padding: 0;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+}
+
+li{
+    font-weight: 600;
+    color: #2e2e2e;
+    padding: 10px 12px;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    transition: 0.25s linear all;
+
+    &:hover{
+        background-color: #c7a968;
+        color: #ffeeca;
+        cursor: pointer;
+    }
+}
+
+.logout{
+    position: absolute;
+    bottom: 0;
+    width: 180px;
+    padding: 10px 12px;
+}
